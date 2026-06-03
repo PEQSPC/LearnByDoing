@@ -1,0 +1,4 @@
+name: Calculator API Local
+variables:
+  - name: IP_LOCAL
+    value: http://localhost:3000/

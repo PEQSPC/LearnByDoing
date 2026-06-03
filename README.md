@@ -12,6 +12,9 @@ linux is better than windows but i use windows because i dont know
 ubuntu fan
 LEARNING KUBERNETES with linode cluster and a kind cluster on wsl
 firefox or brave for browser brother ??
+akita is the best youtuber to talk about AI was there that i saw TDD is better with AI
+get attention with folder struture
+use bruno has the thing we does
 
 ## tools to run this project
 
