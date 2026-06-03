@@ -85,3 +85,8 @@ chore(deps): upgrade express to v5
 ```
 
 types: `feat`, `fix`, `chore`, `docs`, `refactor`, `test`
+
+
+## Github Pages Mkdocs
+
+mkdocs gh-deploy
